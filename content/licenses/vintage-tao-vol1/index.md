@@ -101,3 +101,5 @@ SOURCE & TRADEMARKS
 
 Provided "as is", without warranty of any kind.
 ```
+
+Questions about these terms? Email [neartao@gmail.com](mailto:neartao@gmail.com).
