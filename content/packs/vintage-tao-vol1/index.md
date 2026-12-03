@@ -10,7 +10,7 @@ plus synths, organs, brass, bass, pads, keys, strings, vox, and two drum kits (M
 
 Everything for this volume: the full sample pack plus a pack for each supported instrument.
 New device packs are added as they're made, and everyone who has the bundle gets them free.
-Get it on [Patreon](https://www.patreon.com/neartao) (paid members, or from the shop).
+Get it on [Patreon](https://www.patreon.com/neartao/posts/vintage-tao-vol-176570025) (paid members, or from the shop).
 
 | Pack | What's in it | Status |
 |---|---|---|
@@ -21,7 +21,7 @@ Get it on [Patreon](https://www.patreon.com/neartao) (paid members, or from the 
 
 ## Free Sample Pack
 
-The WAVs on their own are free on [Patreon](https://www.patreon.com/neartao), under a
+The WAVs on their own are free on [Patreon](https://www.patreon.com/neartao/posts/vintage-tao-vol-176980414), under a
 [share-friendly license](/licenses/vintage-tao-vol1/#sample-pack): use them in anything, and
 share the pack with the license file.
 
