@@ -16,8 +16,8 @@ Get it on [Patreon](https://www.patreon.com/neartao/posts/vintage-tao-vol-176570
 |---|---|---|
 | Sample Pack | WAV, 44.1 kHz / 16-bit: 48 melodic samples, 104 drum one-shots | Available, v1.1.0 |
 | OP-1 Field Pack | 48 synth patches and 4 drum kits for the Teenage Engineering OP-1 Field | Available, v1.1.0 |
-| MPC Pack | Programs for Akai MPC | Coming |
-| TR-1000 Pack | Sounds for the Roland TR-1000 | Coming |
+| MPC Pack | 112 programs for Akai MPC (firmware 3.10.1 or later): dry and effected keygroups, drum programs, instrument previews. Installs as an MPC expansion | Available, v1.2.0 |
+| TR-1000 Pack | One project for the Roland TR-1000: 27 kits (Electra and Mover drum kits, instrument preview kits), all 152 sounds built in. Tested on firmware 1.50 | Available, v1.0.0 |
 
 ## Free Sample Pack
 
@@ -28,7 +28,8 @@ share the pack with the license file.
 ## Licenses
 
 - Sample Pack: [share-friendly](/licenses/vintage-tao-vol1/#sample-pack)
-- Device packs: [personal](/licenses/vintage-tao-vol1/#op-1-field-pack): use in anything you
-  make; please don't share the patch files
+- Device packs: personal ([OP-1 Field](/licenses/vintage-tao-vol1/#op-1-field-pack),
+  [MPC](/licenses/vintage-tao-vol1/#mpc-pack), [TR-1000](/licenses/vintage-tao-vol1/#tr-1000-pack)):
+  use in anything you make; please don't share the patch, program, or project files
 
 Questions, comments, or found a bug? Email [neartao@gmail.com](mailto:neartao@gmail.com).
