@@ -23,11 +23,11 @@ If you have a question about any of this, email me at
   basic request information (such as your IP address and browser type) to deliver pages and
   protect the site from abuse. See [Cloudflare's privacy
   policy](https://www.cloudflare.com/privacypolicy/).
-- **Old comments.** Some posts show comments left on the old WordPress version of this site.
-  They're kept as an archive, with the commenter's name as they entered it, and no new comments
-  are collected. Profile pictures next to them are loaded from Gravatar using a one-way hash of
-  the commenter's email address; the address itself isn't displayed. If you left a comment and
-  want it removed, email me and I'll take it down.
+- **Old comments.** Comments left on the old WordPress version of this site are kept as an
+  archive (the commenter's name as they entered it, the comment, and the date). Email addresses
+  aren't kept. They're not currently shown on the site; if they are again, profile pictures
+  would come from Gravatar. No new comments are collected. If you left a comment and want it
+  removed, email me and I'll take it down.
 - **Embedded content.** Some pages embed videos or audio from YouTube, SoundCloud, or similar
   services. When you play them, those services may set cookies or collect data under their own
   policies, for example the [Google Privacy Policy](https://policies.google.com/privacy).
