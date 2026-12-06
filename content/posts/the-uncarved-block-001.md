@@ -1,28 +1,5 @@
 ---
 _elasticsearch_data_sharing_indexed_on: "2025-03-07 18:01:42"
-_g_feedback_shortcode_1a5c8b2377a258247c15a7d1f132b5fc9f396fef: |-
-  [contact-field label="Name" type="name"  required="true" /]
-  				[contact-field label="Email" type="email" required="true" /]
-  				[contact-field label="Website" type="url" /]
-  				[contact-field label="Message" type="textarea" /]
-_g_feedback_shortcode_atts_1a5c8b2377a258247c15a7d1f132b5fc9f396fef:
-  block_template: null
-  block_template_part: null
-  className: null
-  customThankyou: ""
-  customThankyouHeading: Your message has been sent
-  customThankyouMessage: Thank you for your submission!
-  customThankyouRedirect: ""
-  hiddenFields: null
-  id: 4115
-  jetpackCRM: true
-  postToUrl: null
-  salesforceData: null
-  show_subject: "no"
-  subject: '[NearTao&#039;s Blog] '
-  submit_button_text: Submit
-  to: [email removed]
-  widget: 0
 _last_editor_used_jetpack: block-editor
 _publicize_done_22890294: "1"
 _publicize_done_external:

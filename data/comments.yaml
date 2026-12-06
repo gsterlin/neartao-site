@@ -1,6 +1,6 @@
 - id: "1740"
   author_name: Baron
-  author_email: [email removed]
+  avatar_hash: "215602888b8bd3133a8ef7e10c1b5a46b117f4b7f019cb05b4107663c549e32f"
   author_url: ""
   published: 2021-09-10T15:12:08Z
   parent_id: "0"
@@ -9,7 +9,7 @@
   post_id: "542"
 - id: "1603"
   author_name: You just bought an Akai MPC Live/X/One, what next? &#8211; NearTao&#039;s Blog
-  author_email: ""
+  avatar_hash: "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   author_url: https://neartao.com/2021/05/21/you-just-bought-an-akai-mpc-live-x-one-what-next/
   published: 2021-05-21T14:24:01Z
   parent_id: "0"
@@ -18,7 +18,7 @@
   post_id: "542"
 - id: "1615"
   author_name: Syncing your MPC Live mk2/X/One to Eurorak Pamela&#8217;s New Workout &#8211; NearTao&#039;s Blog
-  author_email: ""
+  avatar_hash: "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   author_url: https://neartao.com/2021/06/03/syncing-your-mpc-live-mk2-x-one-to-eurorak-pamelas-new-workout/
   published: 2021-06-03T12:08:55Z
   parent_id: "0"
@@ -27,7 +27,7 @@
   post_id: "542"
 - id: "1742"
   author_name: neartao
-  author_email: [email removed]
+  avatar_hash: "405fbc0912de7b578a44894ac0b8a4e34cf7cbb1893bbb1480434a50a8cd977e"
   author_url: http://neartao.com
   published: 2021-09-11T06:41:19Z
   parent_id: "1740"
@@ -36,7 +36,7 @@
   post_id: "542"
 - id: "1351"
   author_name: You just bought an Akai MPC 500, what next? &#8211; NearTao&#039;s Blog
-  author_email: ""
+  avatar_hash: "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   author_url: https://neartao.com/2021/01/18/so-you-just-bought-an-akai-mpc-500-what-next/
   published: 2021-01-18T10:46:42Z
   parent_id: "0"
@@ -45,7 +45,7 @@
   post_id: "620"
 - id: "1352"
   author_name: You just bought an Akai MPC 500, what next? &#8211; NearTao&#039;s Blog
-  author_email: ""
+  avatar_hash: "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   author_url: https://neartao.com/2021/01/18/so-you-just-bought-an-akai-mpc-500-what-next/
   published: 2021-01-18T10:46:45Z
   parent_id: "0"
@@ -54,7 +54,7 @@
   post_id: "644"
 - id: "917"
   author_name: neartao
-  author_email: [email removed]
+  avatar_hash: "405fbc0912de7b578a44894ac0b8a4e34cf7cbb1893bbb1480434a50a8cd977e"
   author_url: http://neartao.com
   published: 2020-10-05T08:35:51Z
   parent_id: "912"
@@ -66,7 +66,7 @@
   post_id: "644"
 - id: "2619"
   author_name: mastaboog749
-  author_email: [email removed]
+  avatar_hash: "bd92f65a9400d41bc4566fcaf1ada550eada1fd2562bf4ad90472d08e361ca6e"
   author_url: http://www.twitch.tv/mastaboog
   published: 2023-05-03T19:00:17Z
   parent_id: "0"
@@ -75,7 +75,7 @@
   post_id: "644"
 - id: "2621"
   author_name: neartao
-  author_email: [email removed]
+  avatar_hash: "405fbc0912de7b578a44894ac0b8a4e34cf7cbb1893bbb1480434a50a8cd977e"
   author_url: http://neartao.com
   published: 2023-05-07T17:49:36Z
   parent_id: "2619"
@@ -84,7 +84,7 @@
   post_id: "644"
 - id: "912"
   author_name: Ricardo Ocampo Daza
-  author_email: [email removed]
+  avatar_hash: "f7df75f11190310e1bee021a3625bccacaa1702840cff4c4e08b922d642188e0"
   author_url: ""
   published: 2020-10-05T06:03:27Z
   parent_id: "0"
@@ -93,7 +93,7 @@
   post_id: "644"
 - id: "1353"
   author_name: You just bought an Akai MPC 500, what next? &#8211; NearTao&#039;s Blog
-  author_email: ""
+  avatar_hash: "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   author_url: https://neartao.com/2021/01/18/so-you-just-bought-an-akai-mpc-500-what-next/
   published: 2021-01-18T10:46:48Z
   parent_id: "0"
@@ -102,7 +102,7 @@
   post_id: "666"
 - id: "1414"
   author_name: 'Reflection on #jamuary2021 Challenge &#8211; NearTao&#039;s Blog'
-  author_email: ""
+  avatar_hash: "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   author_url: https://neartao.com/2021/02/06/reflection-on-jamuary2021-challenge/
   published: 2021-02-06T10:42:11Z
   parent_id: "0"
@@ -111,7 +111,7 @@
   post_id: "1534"
 - id: "1602"
   author_name: You just bought an Akai MPC Live/X/One, what next? &#8211; NearTao&#039;s Blog
-  author_email: ""
+  avatar_hash: "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   author_url: https://neartao.com/2021/05/21/you-just-bought-an-akai-mpc-live-x-one-what-next/
   published: 2021-05-21T10:38:31Z
   parent_id: "0"
@@ -120,7 +120,7 @@
   post_id: "1752"
 - id: "1704"
   author_name: neartao
-  author_email: [email removed]
+  avatar_hash: "405fbc0912de7b578a44894ac0b8a4e34cf7cbb1893bbb1480434a50a8cd977e"
   author_url: http://neartao.com
   published: 2021-08-07T11:06:06Z
   parent_id: "1703"
@@ -129,7 +129,7 @@
   post_id: "1752"
 - id: "1703"
   author_name: Will
-  author_email: [email removed]
+  avatar_hash: "9401e2d6dbe560edaef03b8c8f4a96cb0b6232bb7ced5e3069996504820d1a79"
   author_url: ""
   published: 2021-08-07T10:37:34Z
   parent_id: "0"
@@ -138,7 +138,7 @@
   post_id: "1752"
 - id: "1706"
   author_name: williambcjones7
-  author_email: [email removed]
+  avatar_hash: "9401e2d6dbe560edaef03b8c8f4a96cb0b6232bb7ced5e3069996504820d1a79"
   author_url: http://williambcjones7.wordpress.com
   published: 2021-08-08T12:17:23Z
   parent_id: "1704"
@@ -147,7 +147,7 @@
   post_id: "1752"
 - id: "1803"
   author_name: chiLL wiLL
-  author_email: [email removed]
+  avatar_hash: "91ecf39d6b01b3e86aaa6d4c1d446798e76ce70d1fd9f84534a68ad4d6acd77b"
   author_url: ""
   published: 2021-11-02T19:24:59Z
   parent_id: "0"
@@ -156,7 +156,7 @@
   post_id: "1752"
 - id: "1804"
   author_name: neartao
-  author_email: [email removed]
+  avatar_hash: "405fbc0912de7b578a44894ac0b8a4e34cf7cbb1893bbb1480434a50a8cd977e"
   author_url: http://neartao.com
   published: 2021-11-02T20:36:19Z
   parent_id: "1803"
@@ -165,7 +165,7 @@
   post_id: "1752"
 - id: "2702"
   author_name: williambcjones7
-  author_email: [email removed]
+  avatar_hash: "7611182c43501a14884d7a66ffa1fd0b5892b6eaae36138144c522683e1ffc8f"
   author_url: ""
   published: 2023-12-23T19:50:58Z
   parent_id: "0"
@@ -174,7 +174,7 @@
   post_id: "1752"
 - id: "2703"
   author_name: neartao
-  author_email: [email removed]
+  avatar_hash: "405fbc0912de7b578a44894ac0b8a4e34cf7cbb1893bbb1480434a50a8cd977e"
   author_url: http://neartao.com
   published: 2023-12-25T07:39:54Z
   parent_id: "2702"
@@ -183,7 +183,7 @@
   post_id: "1752"
 - id: "1427"
   author_name: Akai MPC Live/X/One Bluetooth Midi and iPad Synth &#8211; NearTao&#039;s Blog
-  author_email: ""
+  avatar_hash: "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   author_url: https://neartao.com/2021/02/08/akai-mpc-live-x-one-bluetooth-midi-and-ipad-synth/
   published: 2021-02-08T10:43:05Z
   parent_id: "0"
@@ -192,7 +192,7 @@
   post_id: "1967"
 - id: "1894"
   author_name: neartao
-  author_email: [email removed]
+  avatar_hash: "405fbc0912de7b578a44894ac0b8a4e34cf7cbb1893bbb1480434a50a8cd977e"
   author_url: http://neartao.com
   published: 2022-03-15T13:30:11Z
   parent_id: "0"
@@ -205,8 +205,8 @@
   post_url: /2021/02/21/akai-vx90-heart-akai-s950-samples-n-programs/
   post_id: "2382"
 - id: "1895"
-  author_name: [email removed]
-  author_email: [email removed]
+  author_name: Anonymous
+  avatar_hash: "51ae7c9477c8f1613bedb82b8dfaf56838928a16f2ae8841ae54b54228750ef8"
   author_url: ""
   published: 2022-03-15T13:48:35Z
   parent_id: "1894"
@@ -219,8 +219,8 @@
   post_url: /2021/02/21/akai-vx90-heart-akai-s950-samples-n-programs/
   post_id: "2382"
 - id: "1893"
-  author_name: [email removed]
-  author_email: [email removed]
+  author_name: Anonymous
+  avatar_hash: "51ae7c9477c8f1613bedb82b8dfaf56838928a16f2ae8841ae54b54228750ef8"
   author_url: ""
   published: 2022-03-15T12:52:55Z
   parent_id: "0"
@@ -229,7 +229,7 @@
   post_id: "2382"
 - id: "2629"
   author_name: Micah
-  author_email: [email removed]
+  avatar_hash: "a5381b1f76d4a39ef7d0264255e15f65359b9895c396b10719c26d9fdefb4e31"
   author_url: ""
   published: 2023-05-28T21:06:35Z
   parent_id: "0"
@@ -238,7 +238,7 @@
   post_id: "3081"
 - id: "2006"
   author_name: Katja &amp; Rob - GET-SHOT.de
-  author_email: [email removed]
+  avatar_hash: "372cf5d482d3bee003a7710c10bf5c152ad45a6fe4af251376d950f95f7c4e84"
   author_url: http://get-shot.de
   published: 2022-09-13T19:27:22Z
   parent_id: "0"
@@ -250,7 +250,7 @@
   post_id: "3802"
 - id: "2007"
   author_name: neartao
-  author_email: [email removed]
+  avatar_hash: "405fbc0912de7b578a44894ac0b8a4e34cf7cbb1893bbb1480434a50a8cd977e"
   author_url: http://neartao.com
   published: 2022-09-13T19:40:09Z
   parent_id: "2006"
@@ -259,7 +259,7 @@
   post_id: "3802"
 - id: "2698"
   author_name: ethnopiper
-  author_email: [email removed]
+  avatar_hash: "4c37763f87fa14ab7407f19a6a8be4e8d8228e643ba08dbcf2d416d6c6acc10e"
   author_url: http://ethnopiper.wordpress.com
   published: 2023-12-11T17:44:45Z
   parent_id: "0"
@@ -268,7 +268,7 @@
   post_id: "4018"
 - id: "2699"
   author_name: neartao
-  author_email: [email removed]
+  avatar_hash: "405fbc0912de7b578a44894ac0b8a4e34cf7cbb1893bbb1480434a50a8cd977e"
   author_url: http://neartao.com
   published: 2023-12-11T18:04:13Z
   parent_id: "2698"
@@ -277,7 +277,7 @@
   post_id: "4018"
 - id: "2700"
   author_name: Alwin Vestergaard
-  author_email: [email removed]
+  avatar_hash: "4e3892132c1c623c86b2896c35e77a6130225ca3fcec191cac4876993ede0028"
   author_url: ""
   published: 2023-12-12T07:52:27Z
   parent_id: "0"
@@ -286,7 +286,7 @@
   post_id: "4018"
 - id: "2701"
   author_name: neartao
-  author_email: [email removed]
+  avatar_hash: "405fbc0912de7b578a44894ac0b8a4e34cf7cbb1893bbb1480434a50a8cd977e"
   author_url: http://neartao.com
   published: 2023-12-12T07:53:27Z
   parent_id: "2700"
@@ -295,7 +295,7 @@
   post_id: "4018"
 - id: "2704"
   author_name: In the top 2%?! &#8211; NearTao&#039;s Blog
-  author_email: ""
+  avatar_hash: "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   author_url: https://neartao.com/2024/05/10/in-the-top-2/
   published: 2024-05-10T10:53:52Z
   parent_id: "0"

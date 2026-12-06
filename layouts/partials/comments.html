@@ -35,7 +35,7 @@
       <li id="comment-{{ $id }}" data-reply-to="comment-{{ $parent_id }}" >
         <div class="comment-meta">
           <!-- Optional: get Gravatar profile pic from email -->
-          <img src="https://gravatar.com/avatar/{{ sha256 (index . "author_email") }}" />
+          <img src="https://gravatar.com/avatar/{{ index . "avatar_hash" }}" />
 
           <!-- Optional: keep author URL -->
           {{ with $author_link }}

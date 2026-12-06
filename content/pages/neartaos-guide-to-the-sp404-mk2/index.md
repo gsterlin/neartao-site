@@ -4,29 +4,6 @@ _coblocks_attr: ""
 _coblocks_dimensions: ""
 _coblocks_responsive_height: ""
 _elasticsearch_data_sharing_indexed_on: "2024-05-21 13:05:31"
-_g_feedback_shortcode_atts_b10a2790d1b0679cb1a417d300e40f572256529f:
-  block_template: null
-  block_template_part: null
-  className: null
-  customThankyou: ""
-  customThankyouHeading: Your message has been sent
-  customThankyouMessage: Thank you for your submission!
-  customThankyouRedirect: ""
-  hiddenFields: null
-  id: 3609
-  jetpackCRM: true
-  postToUrl: null
-  salesforceData: null
-  show_subject: "no"
-  subject: '[NearTao&#039;s Blog] NearTao''s Guide to the SP404-mk2'
-  submit_button_text: Submit
-  to: [email removed]
-  widget: 0
-_g_feedback_shortcode_b10a2790d1b0679cb1a417d300e40f572256529f: |-
-  [contact-field label="Name" type="name"  required="true" /]
-  				[contact-field label="Email" type="email" required="true" /]
-  				[contact-field label="Website" type="url" /]
-  				[contact-field label="Message" type="textarea" /]
 _last_editor_used_jetpack: block-editor
 _publicize_pending: "1"
 _starter_page_template: blank
