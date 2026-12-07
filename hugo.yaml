@@ -21,7 +21,7 @@ params:
   hideFooter: true
   # Short intro on the home page; PaperMod shows social icons only inside it.
   homeInfoParams:
-    Title: Inner peace and inner beats.
+    Title: If it sounds good, it is good.
     Content: >-
       Tutorials on samplers and grooveboxes: the In Five series, free guides for the
       SP-404 mk2 and M8, and sample packs.
