@@ -7,6 +7,9 @@ taxonomies:
   tag: tags
 params:
   description: Inner peace and inner beats.
+  # Newer Hugo removed site.Author; PaperMod's RSS template falls back to it when this is
+  # unset, which fails the build on Hugo 0.156+.
+  author: NearTao
   defaultTheme: auto
   disableThemeToggle: true
   showShareButtons: true
@@ -38,15 +41,22 @@ outputFormats:
     baseName: feed
 menu:
   main:
-    - name: Music-2
-      url: /music-2/
+    - name: Lessons
+      url: /lessons/
       weight: 1
-    - name: Albums
-      url: /music/
+    - name: SP-404 mk2 Guide
+      url: /neartaos-guide-to-the-sp404-mk2/
       weight: 2
+    - name: Packs
+      url: /packs/
+      weight: 3
+    - name: Music
+      identifier: albums
+      url: /music/
+      weight: 4
     - name: About
       url: /about/
-      weight: 3
+      weight: 5
     - name: "\U0001F50D"
       url: /search/
-      weight: 4
+      weight: 6
