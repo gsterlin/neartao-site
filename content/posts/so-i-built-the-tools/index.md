@@ -2,7 +2,7 @@
 title: 'So I Built the Tools'
 date: '2026-12-07T10:02:30-05:00'
 # Stays off the live site until this is false (Cloudflare builds without drafts).
-draft: true
+draft: false
 categories:
   - news
 tags:
@@ -11,8 +11,6 @@ tags:
   - youtube
 summary: Sixteen months ago I said I needed tools to manage everything I put out. Here's what I built, and what it means for the channel, the site and lessons.
 ---
-
-<!-- DRAFT for the author: rewrite freely in your own voice. Facts to check are marked "Author:". -->
 
 Long time folks... again. Last time I posted here I said:
 
@@ -46,10 +44,9 @@ A small set of tools, just for me, that:
 - **Never post anything on their own.** Every change gets shown to me first, and nothing goes
   live until I say so.
 
-<!-- Author: mention how it was built (e.g. with an AI coding assistant) if you want to. -->
-
 This site also moved off WordPress. It's now a simple static site that I control. A few old
-images didn't survive the move, and I'm working on getting them back.
+images didn't survive the move, and I'm working on getting them back. Being a good "netizen"
+requires work, and I really don't intend to leave a broken mess behind me.
 
 ## What's new for you
 
@@ -66,8 +63,6 @@ need more back and forth than a YouTube comment.
 The point of all this was to get the busywork out of the way so I can get back to making
 things. A steadier schedule of videos is the goal, and maybe a few more posts here than one
 every year and a half.
-
-<!-- Author: anything specific coming up (a series, a device) you're happy to name? -->
 
 Thanks for sticking around, everybody. Keep making music, and remember: if it sounds good, it is
 good. Peace!

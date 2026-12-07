@@ -1,5 +1,5 @@
 baseURL: https://neartao.com
-languageCode: en
+locale: en
 title: NearTao's Blog
 theme: PaperMod
 # New posts get WordPress-style URLs from their date and folder name. Migrated posts set
