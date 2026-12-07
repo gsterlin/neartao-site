@@ -2,6 +2,11 @@ baseURL: https://neartao.com
 languageCode: en
 title: NearTao's Blog
 theme: PaperMod
+# New posts get WordPress-style URLs from their date and folder name. Migrated posts set
+# `url` in front matter, which takes precedence, so their URLs don't change.
+permalinks:
+  page:
+    posts: /:year/:month/:day/:contentbasename/
 taxonomies:
   category: categories
   tag: tags
