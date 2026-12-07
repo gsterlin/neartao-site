@@ -58,7 +58,7 @@ Vintage Tao Volume 1 — OP-1 Field Pack
 © 2026 Greg Sterling (NearTao) · https://neartao.com
 
 WHAT THIS COVERS
-  The OP-1 Field patches and programs in this pack.
+  The OP-1 Field instrument project files in this pack.
 
 WHO THIS COVERS
   You, if you bought this pack or received it as a Patreon member. It's yours to keep:
@@ -111,7 +111,7 @@ Vintage Tao Volume 1 — MPC Pack
 © 2026 Greg Sterling (NearTao) · https://neartao.com
 
 WHAT THIS COVERS
-  The MPC patches and programs in this pack.
+  The MPC instrument project files in this pack.
 
 WHO THIS COVERS
   You, if you bought this pack or received it as a Patreon member. It's yours to keep:
@@ -164,7 +164,7 @@ Vintage Tao Volume 1 — TR-1000 Pack
 © 2026 Greg Sterling (NearTao) · https://neartao.com
 
 WHAT THIS COVERS
-  The TR-1000 patches and programs in this pack.
+  The TR-1000 instrument project files in this pack.
 
 WHO THIS COVERS
   You, if you bought this pack or received it as a Patreon member. It's yours to keep:
@@ -203,6 +203,59 @@ GOT A CONTENT ID CLAIM ON YOUR WORK?
 SOURCE & TRADEMARKS
   Recorded and designed by NearTao from an E-MU Vintage Pro sound module, and programmed on a Teenage Engineering OP-1 Field, an Akai MPC and a Roland TR-1000.
   E-MU, Vintage Pro, Teenage Engineering, OP-1, Akai, Roland, and TR-1000 are trademarks of their respective owners. This pack is not affiliated
+  with or endorsed by them.
+
+Provided "as is", without warranty of any kind.
+```
+
+## SP-404MKII Pack
+
+Ships as LICENSE.txt in the SP-404MKII Pack zip.
+
+```text
+Vintage Tao Volume 1 — SP-404MKII Pack
+© 2026 Greg Sterling (NearTao) · https://neartao.com
+
+WHAT THIS COVERS
+  The SP-404MKII instrument project files in this pack.
+
+WHO THIS COVERS
+  You, if you bought this pack or received it as a Patreon member. It's yours to keep:
+  this license is perpetual and doesn't end if your membership does.
+  Your band, studio, and collaborators may use the patches on projects you work on
+  together, including finishing, performing, and remixing that work later, even after
+  they've moved on. The patch files stay with you; collaborators shouldn't take them into
+  their own separate projects.
+
+USE IN YOUR WORK — free, no permission needed
+  Play, record, perform, edit, and resample these patches in music, sound design, video,
+  streams, games, and any other production, commercial or not, royalty-free. What you make
+  with them is yours.
+  Updates to this pack are included: new versions you receive are covered by this license.
+  Credit is optional, but always appreciated. Suggested wording:
+    "Sounds: Vintage Tao Vol 1 by NearTao — https://neartao.com"
+  If you make something with these, I'd love to hear it. Say hi!
+
+PLEASE DON'T
+  - Share, upload, or give away the patch files themselves. If a friend wants them, point
+    them to https://neartao.com/packs/vintage-tao-vol1/.
+  - Sell or redistribute the patches, original or modified, or include them in another
+    patch bank, preset pack, sample pack, or instrument.
+  - Sell or give away loops, one-shots, or sample libraries made mainly from recordings of
+    these patches. Music and soundtracks that use them are fine; sound libraries are not.
+  - Publish project files (e.g. OP-1 tapes, MPC projects) that contain the patches. Sharing
+    them with your collaborators is fine.
+  - Claim the patches as your own creation.
+  - Register these sounds, or works made mainly of unaltered sounds from this pack, with
+    YouTube Content ID or similar systems.
+
+GOT A CONTENT ID CLAIM ON YOUR WORK?
+  These sounds aren't registered with Content ID by me. If you receive a claim on a work
+  that uses them, dispute it and reference this license: https://neartao.com/licenses/vintage-tao-vol1/
+
+SOURCE & TRADEMARKS
+  Recorded and designed by NearTao from an E-MU Vintage Pro sound module, and programmed on a Teenage Engineering OP-1 Field, an Akai MPC, a Roland TR-1000 and a Roland SP-404MKII.
+  E-MU, Vintage Pro, Teenage Engineering, OP-1, Akai, Roland, TR-1000, and SP-404MKII are trademarks of their respective owners. This pack is not affiliated
   with or endorsed by them.
 
 Provided "as is", without warranty of any kind.
