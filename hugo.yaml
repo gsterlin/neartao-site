@@ -50,13 +50,19 @@ menu:
     - name: Packs
       url: /packs/
       weight: 3
-    - name: Music
+    # WordPress had "Albums" (the /music/ page) and the "Music Production" category for
+    # articles; naming a menu entry plain "Music" is ambiguous to Hugo (page vs category).
+    - name: Articles
+      identifier: articles
+      url: /categories/music-production/
+      weight: 4
+    - name: Albums
       identifier: albums
       url: /music/
-      weight: 4
+      weight: 5
     - name: About
       url: /about/
-      weight: 5
+      weight: 6
     - name: "\U0001F50D"
       url: /search/
-      weight: 6
+      weight: 7
