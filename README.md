@@ -14,7 +14,7 @@ Hugo site (theme PaperMod). Cloudflare builds and publishes it on every push to 
 
    The folder name becomes the URL: `/YYYY/MM/DD/my-topic/`, from the post's `date`.
    **Naming:** a short slug from the title, lower case, words joined by hyphens, no date
-   (the URL already has it) and no filler words: "So I Built the Tools" →
+   (the URL already has it); trim it if the title is long: "So I Built the Tools" →
    `so-i-built-the-tools`, "SP-404 mk2 Resampling Tips" → `sp-404-mk2-resampling-tips`.
    Changing the folder name after publishing changes the URL, so settle it first.
 3. Write in `content/posts/my-topic/index.md` (Markdown). Put images in the same folder and
