@@ -19,6 +19,17 @@ params:
   showCodeCopyButtons: true
   comments: true
   hideFooter: true
+  # Short intro on the home page; PaperMod shows social icons only inside it.
+  homeInfoParams:
+    Title: Inner peace and inner beats.
+    Content: >-
+      Tutorials on samplers and grooveboxes: the In Five series, free guides for the
+      SP-404 mk2 and M8, and sample packs.
+  socialIcons:
+    - name: youtube
+      url: https://www.youtube.com/channel/UCD2urNmxTgZBdfCSWYyovCw
+    - name: patreon
+      url: https://www.patreon.com/neartao
   assets:
     favicon: /favicon.ico
     disableHLJS: true
