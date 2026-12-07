@@ -1,1 +1,3 @@
 .hugo_build.lock
+# Handoff task file is local (nt-pm process)
+handoff/TASK.md
