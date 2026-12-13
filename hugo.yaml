@@ -66,6 +66,9 @@ menu:
     - name: Packs
       url: /packs/
       weight: 3
+    - name: Plugins
+      url: /plugins/
+      weight: 3
     # WordPress had "Albums" (the /music/ page) and the "Music Production" category for
     # articles; naming a menu entry plain "Music" is ambiguous to Hugo (page vs category).
     - name: Articles
