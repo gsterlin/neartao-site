@@ -1,7 +1,7 @@
 ---
 title: "Tao Juggler"
 url: /plugins/tao-juggler/
-date: "2026-12-16"
+date: "2026-12-13"
 draft: true # launch: set the shop link below, then false
 description: "A tempo-synced buffer effect for MPC standalone and the MPC Sample: repeats, scratches, tape stops, gates and echoes, locked to your groove."
 ---
