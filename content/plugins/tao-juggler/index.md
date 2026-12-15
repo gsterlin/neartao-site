@@ -1,8 +1,8 @@
 ---
 title: "Tao Juggler"
 url: /plugins/tao-juggler/
-date: "2026-12-13"
-draft: true # launch: set the shop link below, then false
+date: "2026-12-15"
+draft: false
 description: "A tempo-synced buffer effect for MPC standalone and the MPC Sample: repeats, scratches, tape stops, gates and echoes, locked to your groove."
 ---
 Tao Juggler is a tempo-synced effect plugin for MPC standalone hardware and the MPC Sample. It
@@ -10,7 +10,7 @@ records the last few bars of whatever you play into it and plays them back in a 
 time with your song: repeats, rolls, reverses, scratches, tape stops, gates, filter sweeps and
 echoes.
 
-**[Get Tao Juggler on Patreon](SHOP-LINK)**: $10, or free for paid members.
+**[Get Tao Juggler on Patreon](https://www.patreon.com/neartao/posts/tao-juggler-1-0-178327824)**: $10, or free for paid members.
 
 ## What it does
 
