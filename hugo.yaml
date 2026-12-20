@@ -79,8 +79,8 @@ menu:
       identifier: albums
       url: /music/
       weight: 5
-    - name: About
-      url: /about/
+    - name: Hello
+      url: /hello/
       weight: 6
     - name: "\U0001F50D"
       url: /search/
