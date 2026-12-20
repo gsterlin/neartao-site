@@ -11,16 +11,23 @@ comments: false
 I make music, and I help people get more out of the gear they already own.
 
 Buying gear is the easy part. Getting good with it takes time, so I break it into small
-pieces, usually five minutes or so. I care about the *why* as much as the *what*, because why
-is so much more interesting to me.
+pieces, usually five minutes or so. I care about the *why* as much as the *what*. Why is so
+much more interesting to me.
 
 I enjoy teaching because it's how I learn. If I make videos about a piece of gear, it's
-because I enjoy it and my community has shown an interest in it.
+because I enjoy it and my community has shown an interest in it. My goal is to learn
+instruments deeply and share what I know, to show that if I can make music, anybody can.
 
 ## Where to start
 
-- **Watch:** [short lessons on YouTube](https://www.youtube.com/@NearTao) for the SP-404 mk2,
-  MPC, M8, OP-XY and more
+- **Watch:** [short lessons on YouTube](https://www.youtube.com/@NearTao), or go straight to
+  your instrument: [SP-404 mk2](https://www.youtube.com/playlist?list=PLreK50aqgX-ZR-vsYN_I8ssY1yAUhIS58),
+  [MPC](https://www.youtube.com/playlist?list=PLreK50aqgX-Y-CESPDo3fn0F1P3YsPJ5d),
+  [MPC Sample](https://www.youtube.com/playlist?list=PLreK50aqgX-bMfuVz9wRriVK2oRhDgxsf),
+  [M8](https://www.youtube.com/playlist?list=PLreK50aqgX-Ycl0mf1inRf5GOH2MOrbOQ),
+  [P-6](https://www.youtube.com/playlist?list=PLreK50aqgX-b5YAbjmevJbhZqHDCS4i6i),
+  [OP-1 Field](https://www.youtube.com/playlist?list=PLreK50aqgX-ZBDhZOlIKnuPbvonsYaOmb),
+  [OP-XY](https://www.youtube.com/playlist?list=PLreK50aqgX-aTCNIZz8nA-iW2wSzOwaNI)
 - **Read:** [guides and quick references](https://www.patreon.com/neartao) to keep next to
   your gear
 - **Make something:** [sample packs and plugins](https://www.patreon.com/neartao/shop) built
@@ -41,8 +48,8 @@ work together. I work with companies on:
 - presets, kits and sound design
 
 Every project is different, so start by telling me about you: what you're making, who it's
-for, and where you could use some help. From there we can talk about what makes sense, and
-what it costs.
+for, and where you could use some help. I'm always looking for working relationships that make
+sense for both of us, and I'm happy to provide professional pricing on request.
 
 What I cover on my channel is always my own choice, so I can't promise videos.
 
