@@ -7,7 +7,7 @@ date: "2026-12-20T12:00:00+00:00"
 author: neartao
 description: Who NearTao is, where to start, and how to work together.
 comments: false
-showShareButtons: false
+disableShare: true
 ---
 I make music, and I help people get more out of the gear they already own.
 
