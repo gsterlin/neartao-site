@@ -39,6 +39,8 @@ params:
       url: https://discord.gg/qMuSpuxC4n
     - name: instagram
       url: https://www.instagram.com/near_tao/
+    - name: x
+      url: https://x.com/neartao
     - name: soundcloud
       url: https://soundcloud.com/neartao
     - name: bandcamp
