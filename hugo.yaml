@@ -35,6 +35,14 @@ params:
       url: https://www.youtube.com/channel/UCD2urNmxTgZBdfCSWYyovCw
     - name: patreon
       url: https://www.patreon.com/neartao
+    - name: discord
+      url: https://discord.gg/qMuSpuxC4n
+    - name: instagram
+      url: https://www.instagram.com/near_tao/
+    - name: soundcloud
+      url: https://soundcloud.com/neartao
+    - name: bandcamp
+      url: https://neartao.bandcamp.com
   assets:
     favicon: /favicon.ico
     disableHLJS: true

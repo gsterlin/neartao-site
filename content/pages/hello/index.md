@@ -7,6 +7,7 @@ date: "2026-12-20T12:00:00+00:00"
 author: neartao
 description: Who NearTao is, where to start, and how to work together.
 comments: false
+showShareButtons: false
 ---
 I make music, and I help people get more out of the gear they already own.
 
@@ -37,6 +38,10 @@ instruments deeply and share what I know, to show that if I can make music, anyb
 
 A lot of time goes into all of this. The packs, plugins, lessons and Patreon memberships are
 what support it.
+
+## Where to find me
+
+{{< social >}}
 
 ## Work with me
 
