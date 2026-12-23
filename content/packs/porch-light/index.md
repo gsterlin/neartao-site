@@ -3,7 +3,7 @@ title: "Porch Light"
 url: /packs/porch-light/
 date: "2026-12-23"
 ---
-Porch Light is a lo-fi pack for the Akai MPC Sample: kits, loops and one-shots made from my own synth patches and my own voice.
+Porch Light is a lo-fi pack for the Akai MPC Sample: kits, loops and one-shots made from my own synth patches, field recordings and voice.
 
 ## One More: free now
 
