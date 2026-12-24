@@ -1,3 +1,6 @@
 .hugo_build.lock
 # Handoff task file is local (nt-pm process)
 handoff/TASK.md
+# Hugo build output and cache (Cloudflare builds the site from source)
+public/
+resources/_gen/
